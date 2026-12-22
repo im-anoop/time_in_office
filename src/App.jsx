@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import OfficeTimer from "./OfficeTimer";
 
 const defaultCheckin = {
   hour: "09",
@@ -83,6 +84,8 @@ export default function App() {
         <h1>Office Hours Calculator</h1>
         <p>Enter your check-in and check-out times to calculate office hours and work time.</p>
       </header>
+
+      <OfficeTimer />
 
       <main className="calculator-card">
         <section className="time-panel">
